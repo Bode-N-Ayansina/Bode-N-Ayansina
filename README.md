@@ -1,6 +1,6 @@
 # Bode N. Ayansina
 
-IT Support · Cybersecurity · Web & App Development · AI Automation & Systems Design
+Cybersecurity · IT Support · Web & App Development · AI Automation & Systems Design
 
 👋 I build and secure systems — from hardening on-prem infrastructure, to shipping client websites end to end, to designing AI-agent automation that runs real workflows. This page is organized by what you're looking for, so scroll to the section that matches.
 
